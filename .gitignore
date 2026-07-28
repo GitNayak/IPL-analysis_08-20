@@ -1,0 +1,14 @@
+# Jupyter Notebook temporary checkpoints
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local environment folders
+venv/
+.venv/
+env/
+ENV/
